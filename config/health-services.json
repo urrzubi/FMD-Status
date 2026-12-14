@@ -1,0 +1,17 @@
+[
+  {"id":"nodered","name":"Node-RED","group":"NODERED","url":null,"method":"GET","note":"Configurar endpoint health público, sin efectos secundarios"},
+  {"id":"farmanager","name":"Farmanager","group":"INTERFACE TERCEROS","url":null,"method":"GET","note":"Sin endpoint health público confirmado"},
+  {"id":"salto","name":"Salto","group":"INTERFACE TERCEROS","url":null,"method":"GET","note":"Confirmar endpoint ligero y público"},
+  {"id":"sifarma","name":"Sifarma","group":"INTERFACE TERCEROS","url":null,"method":"GET","note":"No ejecutar autenticación cada cinco minutos"},
+  {"id":"twilio","name":"Twilio","group":"INTERFACE TERCEROS","url":null,"method":"GET","note":"Configurar endpoint de estado público autorizado"},
+  {"id":"github-fmd","name":"GitHub – actualizaciones FMD","group":"GITHUB","url":"https://raw.githubusercontent.com/MedicalDispenser/FMD/main/update.ini","method":"GET","kind":"ini"},
+  {"id":"github-beta","name":"GitHub – actualizaciones beta","group":"GITHUB","url":"https://raw.githubusercontent.com/MedicalDispenser/FMD_BETA/main/update.ini","method":"GET","kind":"ini"},
+  {"id":"fagor-web","name":"Fagor Healthcare – web","group":"FAGORHEALTHCARE","url":"https://fagorhealthcare.com/","method":"GET"},
+  {"id":"fagor-fmd","name":"Fagor Healthcare – actualizaciones","group":"FAGORHEALTHCARE","url":"https://www.fagorhealthcare.com/FMD/update.ini","method":"GET","kind":"ini"},
+  {"id":"fagor-beta","name":"Fagor Healthcare – actualizaciones beta","group":"FAGORHEALTHCARE","url":"https://www.fagorhealthcare.com/FMD_BETA/update.ini","method":"GET","kind":"ini"},
+  {"id":"fmdonline","name":"FMD Online","group":"CORE","url":null,"method":"GET","note":"Configurar health público sin credenciales"},
+  {"id":"botplus","name":"BotPlus","group":"BotPlus","url":null,"method":"GET","note":"Sin endpoint HTTPS ligero confirmado"},
+  {"id":"circutrack","name":"CircuTrack","group":"CIRCUTRACK","url":null,"method":"GET","note":"Configurar endpoint de salud sin datos de dispositivo"},
+  {"id":"chatbase","name":"Chatbase – estado del proveedor","group":"CHATBASE","url":"https://status.chatbase.com/v3/components.json","method":"GET","kind":"chatbase"},
+  {"id":"teamviewer","name":"TeamViewer","group":"TEAMVIEWER","url":null,"method":"HEAD","note":"Confirmar URL pública y soporte HEAD; no descargar ejecutables cada cinco minutos"}
+]

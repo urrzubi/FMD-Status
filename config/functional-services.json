@@ -1,0 +1,152 @@
+[
+  {
+    "id": "nodered-actualizacion-1-2",
+    "name": "NODERED.ACTUALIZACION_1_2",
+    "group": "NODERED"
+  },
+  {
+    "id": "nodered-noticias",
+    "name": "NODERED.NOTICIAS",
+    "group": "NODERED"
+  },
+  {
+    "id": "nodered-actualizacion-3",
+    "name": "NODERED.ACTUALIZACION_3",
+    "group": "NODERED"
+  },
+  {
+    "id": "nodered-eventos-shc",
+    "name": "NODERED.EVENTOS_SHC",
+    "group": "NODERED"
+  },
+  {
+    "id": "nodered-registros",
+    "name": "NODERED.REGISTROS",
+    "group": "NODERED"
+  },
+  {
+    "id": "interfaces-farmanager",
+    "name": "INTERFACES.FARMANAGER",
+    "group": "INTERFACE TERCEROS"
+  },
+  {
+    "id": "interfaces-salto",
+    "name": "INTERFACES.SALTO",
+    "group": "INTERFACE TERCEROS"
+  },
+  {
+    "id": "interfaces-sifarma",
+    "name": "INTERFACES.SIFARMA",
+    "group": "INTERFACE TERCEROS"
+  },
+  {
+    "id": "interfaces-twilio",
+    "name": "INTERFACES.TWILIO",
+    "group": "INTERFACE TERCEROS"
+  },
+  {
+    "id": "github-hash-sp",
+    "name": "GITHUB.HASH_SP",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-fmd",
+    "name": "GITHUB.HASH_FMD",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-update",
+    "name": "GITHUB.HASH_UPDATE",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-pt",
+    "name": "GITHUB.HASH_PT",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-fr",
+    "name": "GITHUB.HASH_FR",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-it",
+    "name": "GITHUB.HASH_IT",
+    "group": "GITHUB"
+  },
+  {
+    "id": "github-hash-sft",
+    "name": "GITHUB.HASH_SFT",
+    "group": "GITHUB"
+  },
+  {
+    "id": "fagorhealthcare-hash-sp",
+    "name": "FAGORHEALTHCARE.HASH_SP",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fagorhealthcare-hash-pt",
+    "name": "FAGORHEALTHCARE.HASH_PT",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fagorhealthcare-hash-fr",
+    "name": "FAGORHEALTHCARE.HASH_FR",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fagorhealthcare-hash-it",
+    "name": "FAGORHEALTHCARE.HASH_IT",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fagorhealthcare-hash-sft",
+    "name": "FAGORHEALTHCARE.HASH_SFT",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fagorhealthcare-web",
+    "name": "FAGORHEALTHCARE.WEB",
+    "group": "FAGORHEALTHCARE"
+  },
+  {
+    "id": "fmdonline-autenticacion",
+    "name": "FMDONLINE.AUTENTICACION",
+    "group": "CORE"
+  },
+  {
+    "id": "botplus-server",
+    "name": "BOTPLUS.SERVER",
+    "group": "BotPlus"
+  },
+  {
+    "id": "botplus-medicamentos",
+    "name": "BOTPLUS.MEDICAMENTOS",
+    "group": "BotPlus"
+  },
+  {
+    "id": "circutrack-prog-online",
+    "name": "CIRCUTRACK.PROG_ONLINE",
+    "group": "CIRCUTRACK"
+  },
+  {
+    "id": "chatbase-activo",
+    "name": "CHATBASE.ACTIVO",
+    "group": "CHATBASE"
+  },
+  {
+    "id": "chatbase-asistente",
+    "name": "CHATBASE.ASISTENTE",
+    "group": "CHATBASE"
+  },
+  {
+    "id": "teamviewer-cinfa",
+    "name": "TEAMVIEWER.CINFA",
+    "group": "TEAMVIEWER"
+  },
+  {
+    "id": "teamviewer-fagor",
+    "name": "TEAMVIEWER.FAGOR",
+    "group": "TEAMVIEWER"
+  }
+]

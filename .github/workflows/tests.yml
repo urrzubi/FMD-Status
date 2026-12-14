@@ -1,0 +1,16 @@
+name: Test status monitor
+on:
+  push:
+    paths: ['src/**','tests/**','docs/**','config/**','.github/workflows/tests.yml']
+  pull_request:
+    paths: ['src/**','tests/**','docs/**','config/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test tests/*.test.mjs
+      - run: node --check docs/app.js
